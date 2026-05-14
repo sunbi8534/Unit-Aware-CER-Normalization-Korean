@@ -1,0 +1,2 @@
+# Unit-Aware CER Normalization for Korean ASR Evaluation
+# Python 3.7+ required, no external dependencies
